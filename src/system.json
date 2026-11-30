@@ -8,8 +8,8 @@
   "description": "Implementation of the Cyberpunk RED, Core Rules, for FVTT",
   "compatibility": {
     "minimum": 13,
-    "verified": 13,
-    "maximum": 13
+    "verified": 14,
+    "maximum": 14
   },
   "authors": [
     {
